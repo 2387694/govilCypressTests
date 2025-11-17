@@ -1,0 +1,12 @@
+{
+"title": "שירותי ביטחון הציבור - דוגמא",
+"subtitle": "טקסט לדוגמה עבור MainBanner",
+"image": {
+"url": "/media/sample-banner.jpg",
+"alt": "דוגמה"
+},
+"cta": {
+"text": "למידע נוסף",
+"url": "/he/departments/ministry_of_public_security"
+}
+}

@@ -1,0 +1,12 @@
+{
+"name": "govil-cypress-tests",
+"version": "1.0.0",
+"private": true,
+"scripts": {
+"test": "cypress open",
+"cy:run": "cypress run"
+},
+"devDependencies": {
+"cypress": "^12.0.0"
+}
+}
